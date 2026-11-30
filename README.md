@@ -7,7 +7,7 @@ A tiny web app letting you and your Fluxer friends organize a Secret Santa witho
 The recommended way is to use the provided Docker image: `ghcr.io/yannhodiesne/secret-santa-web:release`
 
 These environement variables are mandatory:
- - `NUXT_SESSION_PASSWORD`: server secret for sessions handling, at least 32 random characters
+ - `NUXT_APP_SECRET`: server secret for sessions handling, at least 32 random characters
  - `NUXT_FLUXER_CLIENT_ID`: the OAuth2 client ID of the Fluxer application
  - `NUXT_FLUXER_CLIENT_SECRET`: the OAuth2 client secret of the Fluxer application
  - `NUXT_FLUXER_API_URL`: the `api` endpoint of the Fluxer instance (defaults to `https://api.fluxer.app/v1` on the hosted instance)
